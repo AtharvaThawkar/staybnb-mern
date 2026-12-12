@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: staybnb-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    plan: free
